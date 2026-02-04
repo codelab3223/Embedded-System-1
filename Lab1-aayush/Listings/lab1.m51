@@ -1,0 +1,99 @@
+BL51 BANKED LINKER/LOCATER V6.22.4.0                                                    02/04/2026  11:27:24  PAGE 1
+
+
+BL51 BANKED LINKER/LOCATER V6.22.4.0, INVOKED BY:
+C:\KEIL_V5\C51\BIN\BL51.EXE .\Objects\sevenSegmentDisplay.obj, .\Objects\squareWave66.obj TO .\Objects\lab1 PRINT (.\Lis
+>> tings\lab1.m51)
+
+
+INPUT MODULES INCLUDED:
+  .\Objects\sevenSegmentDisplay.obj (SEVENSEGMENTDISPLAY)
+  .\Objects\squareWave66.obj (SQUAREWAVE66)
+
+
+LINK MAP OF MODULE:  .\Objects\lab1 (SEVENSEGMENTDISPLAY)
+
+
+            TYPE    BASE      LENGTH    RELOCATION   SEGMENT NAME
+            -----------------------------------------------------
+
+            * * * * * * *   D A T A   M E M O R Y   * * * * * * *
+            REG     0000H     0008H     ABSOLUTE     "REG BANK 0"
+
+            * * * * * * *   C O D E   M E M O R Y   * * * * * * *
+            CODE    0000H     003DH     ABSOLUTE     
+* OVERLAP * CODE    0000H     0015H     ABSOLUTE     
+
+
+
+SYMBOL TABLE OF MODULE:  .\Objects\lab1 (SEVENSEGMENTDISPLAY)
+
+  VALUE           TYPE          NAME
+  ----------------------------------
+
+  -------         MODULE        SEVENSEGMENTDISPLAY
+  C:0034H         SYMBOL        DELAY
+  C:0038H         SYMBOL        L1
+  C:0036H         SYMBOL        L2
+  C:0000H         SYMBOL        LOOP
+  D:00A0H         SYMBOL        P2
+  C:0000H         LINE#         3
+  C:0003H         LINE#         4
+  C:0005H         LINE#         5
+  C:0008H         LINE#         6
+  C:000AH         LINE#         7
+  C:000DH         LINE#         8
+  C:000FH         LINE#         9
+  C:0012H         LINE#         10
+  C:0014H         LINE#         11
+  C:0017H         LINE#         12
+  C:0019H         LINE#         13
+  C:001CH         LINE#         14
+  C:001EH         LINE#         15
+  C:0021H         LINE#         16
+  C:0023H         LINE#         17
+  C:0026H         LINE#         18
+  C:0028H         LINE#         19
+  C:002BH         LINE#         20
+  C:002DH         LINE#         21
+  C:0030H         LINE#         22
+  C:0032H         LINE#         23
+  C:0034H         LINE#         25
+BL51 BANKED LINKER/LOCATER V6.22.4.0                                                  02/04/2026  11:27:24  PAGE 2
+
+
+  C:0036H         LINE#         26
+  C:0038H         LINE#         27
+  C:003AH         LINE#         28
+  C:003CH         LINE#         29
+  -------         ENDMOD        SEVENSEGMENTDISPLAY
+
+  -------         MODULE        SQUAREWAVE66
+  C:000CH         SYMBOL        DELAY
+  C:0010H         SYMBOL        L1
+  C:000EH         SYMBOL        L2
+  C:0000H         SYMBOL        MAIN
+  D:0090H         SYMBOL        P1
+  C:0000H         LINE#         2
+  C:0002H         LINE#         3
+  C:0004H         LINE#         4
+  C:0006H         LINE#         5
+  C:0008H         LINE#         6
+  C:000AH         LINE#         7
+  C:000CH         LINE#         9
+  C:000EH         LINE#         10
+  C:0010H         LINE#         11
+  C:0012H         LINE#         12
+  C:0014H         LINE#         13
+  -------         ENDMOD        SQUAREWAVE66
+
+*** WARNING L5: CODE SPACE MEMORY OVERLAP
+    FROM:    0000H
+    TO:      003CH
+
+******************************************************************************
+* RESTRICTED VERSION WITH 0800H BYTE CODE SIZE LIMIT; USED: 0052H BYTE ( 4%) *
+******************************************************************************
+
+Program Size: data=8.0 xdata=0 code=82
+LINK/LOCATE RUN COMPLETE.  1 WARNING(S),  0 ERROR(S)

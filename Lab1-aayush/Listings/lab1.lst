@@ -1,0 +1,42 @@
+A51 MACRO ASSEMBLER  LAB1                                                                 02/04/2026 10:22:31 PAGE     1
+
+
+MACRO ASSEMBLER A51 V8.2.7.0
+OBJECT MODULE PLACED IN .\Objects\lab1.obj
+ASSEMBLER INVOKED BY: C:\Keil_v5\C51\BIN\A51.EXE lab1.asm SET(SMALL) DEBUG PRINT(.\Listings\lab1.lst) OBJECT(.\Objects\l
+                      ab1.obj) EP
+
+LOC  OBJ            LINE     SOURCE
+
+0000                   1     ORG 00H
+0000 75A055            2             LOOP: MOV P2,#55H
+0003 110C              3             ACALL DELAY 
+0005 75A0AA            4             MOV P2,#0AAH
+0008 110C              5             ACALL DELAY
+000A 80F4              6             SJMP LOOP
+                       7             
+000C 79FF              8             DELAY:MOV R1,#0FFH
+000E 7AFF              9             L2:MOV R2,#0FFH
+0010 DAFE             10             L1:DJNZ R2,L1
+0012 D9FA             11             DJNZ R1,L2
+0014 22               12             RET
+                      13     END
+A51 MACRO ASSEMBLER  LAB1                                                                 02/04/2026 10:22:31 PAGE     2
+
+SYMBOL TABLE LISTING
+------ ----- -------
+
+
+N A M E             T Y P E  V A L U E   ATTRIBUTES
+
+DELAY. . . . . . .  C ADDR   000CH   A   
+L1 . . . . . . . .  C ADDR   0010H   A   
+L2 . . . . . . . .  C ADDR   000EH   A   
+LOOP . . . . . . .  C ADDR   0000H   A   
+P2 . . . . . . . .  D ADDR   00A0H   A   
+
+
+REGISTER BANK(S) USED: 0 
+
+
+ASSEMBLY COMPLETE.  0 WARNING(S), 0 ERROR(S)

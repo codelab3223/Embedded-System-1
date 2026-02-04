@@ -1,0 +1,44 @@
+A51 MACRO ASSEMBLER  SQUAREWAVE66                                                         02/04/2026 11:27:24 PAGE     1
+
+
+MACRO ASSEMBLER A51 V8.2.7.0
+OBJECT MODULE PLACED IN .\Objects\squareWave66.obj
+ASSEMBLER INVOKED BY: C:\Keil_v5\C51\BIN\A51.EXE squareWave66.asm SET(SMALL) DEBUG PRINT(.\Listings\squareWave66.lst) OB
+                      JECT(.\Objects\squareWave66.obj) EP
+
+LOC  OBJ            LINE     SOURCE
+
+0000                   1     ORG 000H
+0000 D291              2             MAIN:SETB P1.1
+0002 110C              3             ACALL DELAY
+0004 110C              4             ACALL DELAY
+0006 C291              5             CLR P1.1
+0008 110C              6             ACALL DELAY 
+000A 80F4              7             SJMP MAIN
+                       8             
+000C 79FF              9             DELAY:MOV R1,#0FFH
+000E 7AFF             10             L2:MOV R2,#0FFH
+0010 DAFE             11             L1:DJNZ R2,L1
+0012 D9FA             12             DJNZ R1,L2
+0014 22               13             RET
+                      14     END
+                                     
+A51 MACRO ASSEMBLER  SQUAREWAVE66                                                         02/04/2026 11:27:24 PAGE     2
+
+SYMBOL TABLE LISTING
+------ ----- -------
+
+
+N A M E             T Y P E  V A L U E   ATTRIBUTES
+
+DELAY. . . . . . .  C ADDR   000CH   A   
+L1 . . . . . . . .  C ADDR   0010H   A   
+L2 . . . . . . . .  C ADDR   000EH   A   
+MAIN . . . . . . .  C ADDR   0000H   A   
+P1 . . . . . . . .  D ADDR   0090H   A   
+
+
+REGISTER BANK(S) USED: 0 
+
+
+ASSEMBLY COMPLETE.  0 WARNING(S), 0 ERROR(S)

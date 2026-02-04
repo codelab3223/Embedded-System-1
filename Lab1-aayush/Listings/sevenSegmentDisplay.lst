@@ -1,0 +1,59 @@
+A51 MACRO ASSEMBLER  SEVENSEGMENTDISPLAY                                                  02/04/2026 11:27:24 PAGE     1
+
+
+MACRO ASSEMBLER A51 V8.2.7.0
+OBJECT MODULE PLACED IN .\Objects\sevenSegmentDisplay.obj
+ASSEMBLER INVOKED BY: C:\Keil_v5\C51\BIN\A51.EXE sevenSegmentDisplay.asm SET(SMALL) DEBUG PRINT(.\Listings\sevenSegmentD
+                      isplay.lst) OBJECT(.\Objects\sevenSegmentDisplay.obj) EP
+
+LOC  OBJ            LINE     SOURCE
+
+0000                   1     ORG 0000H
+0000                   2             LOOP:
+0000 75A080            3             MOV P2,#80H
+0003 1134              4             ACALL DELAY 
+0005 75A086            5             MOV P2,#086H
+0008 1134              6             ACALL DELAY
+000A 75A0DB            7             MOV P2,#0DBH
+000D 1134              8             ACALL DELAY 
+000F 75A0CF            9             MOV P2,#0CFH
+0012 1134             10             ACALL DELAY
+0014 75A0E6           11             MOV P2,#0E6H
+0017 1134             12             ACALL DELAY 
+0019 75A0ED           13             MOV P2,#0EDH
+001C 1134             14             ACALL DELAY     
+001E 75A0FD           15             MOV P2,#0FDH
+0021 1134             16             ACALL DELAY
+0023 75A087           17             MOV P2,#87H
+0026 1134             18             ACALL DELAY 
+0028 75A0FF           19             MOV P2,#0FFH
+002B 1134             20             ACALL DELAY     
+002D 75A0EF           21             MOV P2,#0EFH
+0030 1134             22             ACALL DELAY
+0032 80CC             23             SJMP LOOP
+                      24             
+0034 79FF             25             DELAY:MOV R1,#0FFH
+0036 7AFF             26             L2:MOV R2,#0FFH
+0038 DAFE             27             L1:DJNZ R2,L1
+003A D9FA             28             DJNZ R1,L2
+003C 22               29             RET
+                      30     END
+A51 MACRO ASSEMBLER  SEVENSEGMENTDISPLAY                                                  02/04/2026 11:27:24 PAGE     2
+
+SYMBOL TABLE LISTING
+------ ----- -------
+
+
+N A M E             T Y P E  V A L U E   ATTRIBUTES
+
+DELAY. . . . . . .  C ADDR   0034H   A   
+L1 . . . . . . . .  C ADDR   0038H   A   
+L2 . . . . . . . .  C ADDR   0036H   A   
+LOOP . . . . . . .  C ADDR   0000H   A   
+P2 . . . . . . . .  D ADDR   00A0H   A   
+
+
+REGISTER BANK(S) USED: 0 
+
+
+ASSEMBLY COMPLETE.  0 WARNING(S), 0 ERROR(S)

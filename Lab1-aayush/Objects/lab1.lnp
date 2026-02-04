@@ -1,0 +1,4 @@
+".\Objects\sevenSegmentDisplay.obj",
+".\Objects\squareWave66.obj" 
+TO ".\Objects\lab1" 
+PRINT(".\Listings\lab1.m51")
